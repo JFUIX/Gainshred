@@ -99,13 +99,19 @@ footer b{color:var(--bone)}
 #bmiTip{color:var(--mute);margin-top:18px;min-height:52px}
 @media(max-width:860px){.bmi{grid-template-columns:1fr}.hero .wrap,.res,.loc{grid-template-columns:1fr}.why,.plans{grid-template-columns:1fr}.links{display:none}.stats{grid-template-columns:repeat(2,1fr)}section{padding:64px 0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.why img{width:100%;height:auto;aspect-ratio:1.24;object-fit:cover;object-position:center 12%;display:block;margin-bottom:22px}
+.lead-photo{border-bottom:4px solid var(--lime);mask-image:linear-gradient(90deg,transparent,#000 16%)}
+.hero .wrap:last-child{display:block}.hero{padding-top:44px}h1{font-size:clamp(48px,8.3vw,100px)}
+section{scroll-margin-top:60px}
+@media(max-width:860px){.hero .wrap:first-child{position:relative;isolation:isolate;padding-block:38px}.lead-photo{position:absolute;inset:0;z-index:-1;height:100%;object-fit:cover;object-position:50% 10%;mask-image:linear-gradient(120deg,#0003,#0009 55%,#0001)}.hero p{color:white;text-shadow:0 1px 5px black}.hero{padding-top:0}h1{font-size:clamp(46px,12vw,86px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <span class="demo">DEMO</span>
 <nav><div class="wrap">
 <a class="logo" href="#">GAIN&nbsp;<b>SHRED</b></a>
-<div class="links"><a href="#why">Why Us</a><a href="#membership">Membership</a><a href="#results">Results</a><a href="#bmi">BMI</a><a href="#location">Location</a></div>
+<div class="links"><a href="#why">Why Us</a><a href="#membership">Membership</a><a href="#results">Results</a><a href="#bmi">BMI</a><a href="#location">About</a></div>
 <a class="btn" href="#membership">JOIN NOW</a>
 </div></nav>
 
@@ -113,18 +119,9 @@ footer b{color:var(--bone)}
 <div>
 <h1>BUILD.<br>SHRED.<br>TRANSFORM.</h1>
 <p>Stop waiting for your body to change. Train with purpose, build strength and become the version of yourself you've been working toward.</p>
-<div class="cta"><a class="btn" href="#membership">VIEW MEMBERSHIPS</a><a class="btn ghost" href="#location">FIND THE GYM</a></div>
+<div class="cta"><a class="btn" href="#membership">VIEW MEMBERSHIPS</a><a class="btn ghost" href="#location">EXPLORE THE DEMO</a></div>
 </div>
-<svg class="art" viewBox="0 0 480 420" role="img" aria-label="Loaded barbell on a rack">
-<rect x="20" y="20" width="440" height="380" fill="#0f0f0f" stroke="#232323"/>
-<circle cx="240" cy="200" r="150" fill="#c6ff00" opacity=".12"/>
-<g fill="#333"><rect x="60" y="300" width="14" height="100"/><rect x="406" y="300" width="14" height="100"/><rect x="50" y="290" width="34" height="14"/><rect x="396" y="290" width="34" height="14"/></g>
-<rect x="20" y="196" width="440" height="10" fill="#9a9a94"/>
-<g><rect x="52" y="120" width="26" height="162" rx="4" fill="#c6ff00"/><rect x="82" y="140" width="20" height="122" rx="4" fill="#f4f4f0"/><rect x="106" y="158" width="14" height="86" rx="3" fill="#333"/>
-<rect x="402" y="120" width="26" height="162" rx="4" fill="#c6ff00"/><rect x="378" y="140" width="20" height="122" rx="4" fill="#f4f4f0"/><rect x="360" y="158" width="14" height="86" rx="3" fill="#333"/></g>
-<rect x="124" y="190" width="10" height="22" fill="#050505"/><rect x="346" y="190" width="10" height="22" fill="#050505"/>
-<text x="240" y="352" text-anchor="middle" font-family="Anton,Impact" font-size="30" fill="#f4f4f0" letter-spacing="3">NO EXCUSES</text>
-</svg>
+<img class="art lead-photo" src="assets/focus.webp" width="619" height="619" fetchpriority="high" alt="Athlete resting between sets under lime lights">
 </div>
 <div class="wrap"><div class="stats">
 <div><b>01</b><span>Goal Focused</span></div><div><b>24/7</b><span>Mindset</span></div><div><b>100%</b><span>Commitment</span></div><div><b>∞</b><span>Potential</span></div>
@@ -134,32 +131,32 @@ footer b{color:var(--bone)}
 <div class="head"><small>WHY GAIN SHRED</small><h2>Train for results.</h2><p>Everything you need to stop making excuses and start making progress.</p></div>
 <div class="why">
 <article>
-<svg viewBox="0 0 320 180" role="img" aria-label="Dumbbell"><rect width="320" height="180" fill="#141414"/><rect x="90" y="84" width="140" height="12" fill="#9a9a94"/><rect x="62" y="56" width="28" height="68" rx="4" fill="#c6ff00"/><rect x="40" y="68" width="22" height="44" rx="3" fill="#f4f4f0"/><rect x="230" y="56" width="28" height="68" rx="4" fill="#c6ff00"/><rect x="258" y="68" width="22" height="44" rx="3" fill="#f4f4f0"/></svg>
+<img src="assets/equipment.webp" width="619" height="619" loading="lazy" alt="A rack of dumbbells">
 <h3>Serious Training</h3><p>A focused training environment designed for people who actually want to progress.</p></article>
 <article>
-<svg viewBox="0 0 320 180" role="img" aria-label="Kettlebell"><rect width="320" height="180" fill="#141414"/><path d="M130 70a30 30 0 0 1 60 0" fill="none" stroke="#9a9a94" stroke-width="12"/><circle cx="160" cy="115" r="46" fill="#c6ff00"/><rect x="128" y="108" width="64" height="8" fill="#050505" opacity=".35"/></svg>
+<img src="assets/strength.webp" width="619" height="619" loading="lazy" alt="Athlete training with a kettlebell">
 <h3>Build Strength</h3><p>Train consistently and build strength, muscle and confidence.</p></article>
 <article>
-<svg viewBox="0 0 320 180" role="img" aria-label="Group of members"><rect width="320" height="180" fill="#141414"/><g fill="#333"><circle cx="90" cy="70" r="18"/><path d="M58 150c0-34 14-54 32-54s32 20 32 54z"/><circle cx="230" cy="70" r="18"/><path d="M198 150c0-34 14-54 32-54s32 20 32 54z"/></g><circle cx="160" cy="60" r="22" fill="#c6ff00"/><path d="M122 154c0-40 16-64 38-64s38 24 38 64z" fill="#c6ff00"/></svg>
+<img src="assets/community.webp" width="619" height="619" loading="lazy" alt="Training partners sharing a fist bump">
 <h3>Real Community</h3><p>Surround yourself with people who are working toward becoming better every day.</p></article>
 </div></div></section>
 
 <section id="membership" class="band"><div class="wrap">
 <div class="head"><small>MEMBERSHIPS</small><h2>Choose your commitment.</h2><p>Pick the membership that fits your goals.</p></div>
 <div class="plans">
-<div class="plan"><h3>Monthly</h3><div class="price">PKR 0000 <small>/ month</small></div><ul><li>Full gym access</li><li>Training equipment</li><li>Locker access</li><li>Gym community</li></ul><a class="btn ghost" href="#location">JOIN NOW</a></div>
-<div class="plan pop"><em>MOST POPULAR</em><h3>Quarterly</h3><div class="price">PKR 0000 <small>/ 3 months</small></div><ul><li>Full gym access</li><li>Training equipment</li><li>Priority support</li><li>Better value</li></ul><a class="btn" href="#location">JOIN NOW</a></div>
-<div class="plan"><h3>Annual</h3><div class="price">PKR 0000 <small>/ year</small></div><ul><li>Full gym access</li><li>Training equipment</li><li>Maximum savings</li><li>Long-term commitment</li></ul><a class="btn ghost" href="#location">JOIN NOW</a></div>
+<div class="plan"><h3>Monthly</h3><div class="price">1 month</div><ul><li>Full gym access</li><li>Training equipment</li><li>Locker access</li><li>Gym community</li></ul><a class="btn ghost" href="#location">PLAN INFO</a></div>
+<div class="plan pop"><em>MOST POPULAR</em><h3>Quarterly</h3><div class="price">3 months</div><ul><li>Full gym access</li><li>Training equipment</li><li>Priority support</li><li>Better value</li></ul><a class="btn" href="#location">PLAN INFO</a></div>
+<div class="plan"><h3>Annual</h3><div class="price">12 months</div><ul><li>Full gym access</li><li>Training equipment</li><li>Maximum savings</li><li>Long-term commitment</li></ul><a class="btn ghost" href="#location">PLAN INFO</a></div>
 </div></div></section>
 
 <section id="results"><div class="wrap">
-<div class="head"><small>REAL RESULTS</small><h2>Your before meets after.</h2></div>
+<div class="head"><small>TRACK YOUR PROGRESS</small><h2>More than a mirror.</h2></div>
 <div class="res">
 <div class="ba">
 <figure><svg viewBox="0 0 240 340" role="img" aria-label="Before silhouette"><rect width="240" height="340" fill="#141414"/><circle cx="120" cy="80" r="26" fill="#333"/><path d="M70 300c-8-90 0-150 20-170 14-12 46-12 60 0 20 20 28 80 20 170z" fill="#333"/><ellipse cx="120" cy="215" rx="52" ry="40" fill="#3d3d3d"/></svg><figcaption>BEFORE</figcaption></figure>
 <figure><svg viewBox="0 0 240 340" role="img" aria-label="After silhouette"><rect width="240" height="340" fill="#141414"/><circle cx="120" cy="80" r="26" fill="#f4f4f0"/><path d="M52 150c10-24 40-28 68-28s58 4 68 28l-14 40-16 110H82L66 190z" fill="#c6ff00"/><path d="M92 150h56l-8 70h-40z" fill="#050505" opacity=".25"/></svg><figcaption>AFTER</figcaption></figure>
 </div>
-<div class="side"><small style="color:var(--lime);font-weight:600;letter-spacing:.14em">MEMBER TRANSFORMATION</small><h3>Real People. Real Work.</h3><p>Showcase your strongest transformation stories here.</p><p class="note">Swap the illustrations above for real member before/after photos.</p></div>
+<div class="side"><small style="color:var(--lime);font-weight:600;letter-spacing:.14em">TRAINING LOG</small><h3>Make progress visible.</h3><p>Record your sets, reps and weights. Compare your own sessions over time and celebrate the small wins.</p><p class="note">Illustrations are examples, not member results.</p></div>
 </div></div></section>
 
 <section id="bmi" class="band"><div class="wrap">
@@ -183,17 +180,10 @@ footer b{color:var(--bone)}
 <div class="wrap">
 <div class="head" style="margin:0 auto 20px;text-align:center"><small>FOLLOW THE JOURNEY</small><h2>YOUR NEXT TRANSFORMATION STARTS NOW.</h2></div>
 <p>Follow Gain Shred for workouts, transformations, gym updates, member stories and new offers.</p>
-<a class="btn" href="#">INSTAGRAM →</a>
+<a class="btn" href="#membership">COMPARE PLANS →</a>
 </div></section>
 
-<section id="location"><div class="wrap">
-<div class="head"><small>FIND US</small><h2>COME IN. GET AFTER IT.</h2></div>
-<div class="loc">
-<div class="map"><svg viewBox="0 0 480 340" role="img" aria-label="Map placeholder with pin"><rect width="480" height="340" fill="#0f0f0f"/><g stroke="#232323" stroke-width="10" fill="none"><path d="M0 90h480M0 230h480M120 0v340M330 0v340"/></g><g stroke="#333" stroke-width="3" fill="none"><path d="M0 160l480-40M220 0l60 340"/></g><path d="M240 120c-26 0-44 18-44 42 0 32 44 78 44 78s44-46 44-78c0-24-18-42-44-42z" fill="#c6ff00"/><circle cx="240" cy="162" r="14" fill="#050505"/></svg></div>
-<div>
-<div class="box"><h3>Gain Shred Gym</h3><p>Plot No. XYZ,<br>XYZ Area,<br>XYZ City, XYZ Country</p><a class="btn" href="#">GET DIRECTIONS</a></div>
-<div class="box" style="margin:0"><h3>Ready to join?</h3><p>Have questions about memberships? Message us directly and we'll help you choose the right option.</p><a class="btn ghost" href="#">WHATSAPP US</a></div>
-</div></div></div></section>
+<section id="location"><div class="wrap"><div class="head"><small>ABOUT THIS DEMO</small><h2>Gain Shred Gym</h2><p>This is a website concept by JFUIX with illustrative AI photography. Explore the plans and calculator. Membership sales and gym visits are unavailable in this demo.</p></div><a class="btn" href="#bmi">TRY THE CALCULATOR</a></div></section>
 
 <footer><div class="wrap">
 <span class="logo" style="font-size:22px">GAIN&nbsp;<b>SHRED</b></span>
